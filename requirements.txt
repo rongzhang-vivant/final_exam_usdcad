@@ -1,0 +1,7 @@
+# 项目依赖（后续按 Notebook 实际导入的库固定版本）
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+jupyter
